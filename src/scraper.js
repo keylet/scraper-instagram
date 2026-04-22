@@ -3,7 +3,7 @@ const fs = require('fs').promises;
 const XLSX = require('xlsx');
 
 // CONFIGURACIÓN
-const TARGET_PROFILE = 'leonardodicaprio';
+const TARGET_PROFILE = 'nasa_es';
 const MAX_POSTS = 10;
 const OUTPUT_FILE_JSON = './data/instagram_data.json';
 const OUTPUT_FILE_EXCEL = './data/instagram_data.xlsx';
